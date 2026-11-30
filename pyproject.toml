@@ -1,0 +1,20 @@
+[project]
+name = "ifcbuildingelementpart-ifcclass"
+version = "0.1.0"
+description = "Classify IfcBuildingElementPart layers of layer-based walls as IfcWall / IfcCovering and recalculate IFC4 base quantities."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ifcopenshell>=0.8",
+    "numpy",
+    "pandas",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter",
+    "pytest", # enables EXPRESS rule checks in ifcopenshell.validate
+]
+
+[tool.uv]
+package = false
