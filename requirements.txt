@@ -1,0 +1,5 @@
+ifcopenshell>=0.8
+numpy
+pandas
+pytest        # optional: enables EXPRESS rule checks in ifcopenshell.validate
+jupyter
